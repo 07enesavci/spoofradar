@@ -4,6 +4,7 @@
 [![python](https://img.shields.io/badge/python-3.12-blue.svg)](https://www.python.org)
 [![license](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![live demo](https://img.shields.io/badge/canlı-spoofradar.streamlit.app-ff4b4b.svg)](https://spoofradar.streamlit.app)
+[![release](https://img.shields.io/github/v/release/07enesavci/spoofradar?sort=semver)](https://github.com/07enesavci/spoofradar/releases)
 
 **Canlı uçak trafiğini izleyip spoofing / anomali / GPS-jamming tespit eden savunma aracı.**
 Donanım gerekmez — veri halka açık [adsb.lol](https://adsb.lol) ve [OpenSky Network](https://opensky-network.org) API'lerinden gelir.
